@@ -15,3 +15,14 @@ This scenario is for the site administrator which should install all the system 
 4. Go to the front-end and check if the site appears correclty. The images, the menu, and the login widgets should be configured with the WordPress mechanisms as prefered.
 5. Type http://yourdomain/wpunity-main to check the game design procedure.
 
+## Big model files
+
+For big files you need to modify in php.ini
+
+post_max_size=512M
+memory_limit=512M
+
+Change also in the wordpress .htaccess file
+php_value upload_max_filesize 512M
+php_value post_max_size 512M
+php_value max_input_time 2400
