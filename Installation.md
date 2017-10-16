@@ -23,6 +23,6 @@ For big files you need to modify in php.ini
 2. memory_limit=512M
 
 Change also in the wordpress .htaccess file
-3. php_value upload_max_filesize 512M
-4. php_value post_max_size 512M
-5. php_value max_input_time 2400
+1. php_value upload_max_filesize 512M
+2. php_value post_max_size 512M
+3. php_value max_input_time 2400
