@@ -19,10 +19,10 @@ This scenario is for the site administrator which should install all the system 
 
 For big files you need to modify in php.ini
 
-post_max_size=512M
-memory_limit=512M
+1. post_max_size=512M
+2. memory_limit=512M
 
 Change also in the wordpress .htaccess file
-php_value upload_max_filesize 512M
-php_value post_max_size 512M
-php_value max_input_time 2400
+3. php_value upload_max_filesize 512M
+4. php_value post_max_size 512M
+5. php_value max_input_time 2400
