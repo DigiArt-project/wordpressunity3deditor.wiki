@@ -19,22 +19,10 @@ Some rules exist
   - Multiple texture images. Multiple textures are supported such as 
 
 ```
-newmtl material1
-Ka  1.0 1.0 1.0
-Kd  1.0 1.0 1.0
-Ks  0.0 0.0 0.0
-d  1.0
-Ns  0.0
-illum 0
+newmtl interior
 map_Kd material1.jpg
 
-newmtl material2
-Ka  1.0 1.0 1.0
-Kd  1.0 1.0 1.0
-Ks  0.0 0.0 0.0
-d  1.0
-Ns  0.0
-illum 0
+newmtl exterior
 map_Kd material2.jpg
 ```
 with the prerequisite than jpgs have names that are orthographically ascending, such as material1.jpg, material2.jpg. Otherwise the texture will be wrongly assigned.
