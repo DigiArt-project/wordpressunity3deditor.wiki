@@ -1,5 +1,5 @@
 # Formats
-The Wavefrom OBJ format is currently supported. Currently each model should have one texture file only. FBX format support is under construction. 
+The Wavefrom OBJ format is currently supported. FBX format support is under construction. 
 
 ## OBJ format
 Some rules exist
@@ -15,6 +15,28 @@ Some rules exist
 - myModelMaterial.mtl
   - The material names could include the special word 'NoGlossy', e.g. 'newmtl building2_NoGlossy' that removes any glossiness from the material and makes it look natural.
   - The textures jpgs should be stored without path, e.g. 'map_Kd mymodeltexture.jpg'
+  - Multiple texture images. Multiple textures are supported such as 
+
+```
+newmtl material1
+Ka  1.0 1.0 1.0
+Kd  1.0 1.0 1.0
+Ks  0.0 0.0 0.0
+d  1.0
+Ns  0.0
+illum 0
+map_Kd material1.jpg
+
+newmtl material2
+Ka  1.0 1.0 1.0
+Kd  1.0 1.0 1.0
+Ks  0.0 0.0 0.0
+d  1.0
+Ns  0.0
+illum 0
+map_Kd material2.jpg
+```
+with the prerequisite than jpgs have names that are orthographically ascending, such as material1.jpg, material2.jpg
 
 ### .jpg
 
