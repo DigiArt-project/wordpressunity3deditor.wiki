@@ -13,8 +13,9 @@ Some rules exist
 ### .mtl  
 
 - myModelMaterial.mtl
-  - The material names could include the special word 'NoGlossy', e.g. 'newmtl building2_NoGlossy' that removes any glossiness from the material and makes it look natural.
   - The textures jpgs should be stored without path, e.g. 'map_Kd mymodeltexture.jpg'
+  - 'newmtl building2_NoGlossy': The material names could include the special word 'NoGlossy' that removes any glossiness in Unity3D.
+
   - Multiple texture images. Multiple textures are supported such as 
 
 ```
@@ -36,7 +37,7 @@ Ns  0.0
 illum 0
 map_Kd material2.jpg
 ```
-with the prerequisite than jpgs have names that are orthographically ascending, such as material1.jpg, material2.jpg
+with the prerequisite than jpgs have names that are orthographically ascending, such as material1.jpg, material2.jpg. Otherwise the texture will be wrongly assigned.
 
 ### .jpg
 
