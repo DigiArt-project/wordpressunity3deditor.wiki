@@ -14,7 +14,7 @@
 
 Ensure buttons are working. Make fixes for the stationary content.
 
-## 2. Sprites added compile
+## 2. Sprites-texts added compile
 
 - [ ] Create a game
 - [ ] Add images and text to MainMenu, Help and Credits
