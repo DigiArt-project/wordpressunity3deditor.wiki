@@ -11,3 +11,15 @@
 - c. Options
 - d. Credits
 - e. Exit button
+
+Ensure buttons are working. Make fixes for the stationary content.
+
+## 2. Sprites added compile
+
+- [ ] Create a game
+- [ ] Add images and text to MainMenu, Help and Credits
+- [ ] Compile, Download, Execute
+- [ ] Check the fixes from the 1st cycle
+- [ ] Check if images and text appear well on MainMenu, Help, Credits
+ 
+
