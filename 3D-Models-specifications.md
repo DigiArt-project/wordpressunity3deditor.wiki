@@ -25,7 +25,7 @@ map_Kd material1.jpg
 newmtl exterior
 map_Kd material2.jpg
 ```
-with the prerequisite than jpgs have names that are orthographically ascending, such as material1.jpg, material2.jpg. Otherwise the texture will be wrongly assigned.
+
 
 ### .jpg
 
