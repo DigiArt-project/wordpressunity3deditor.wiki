@@ -1,5 +1,6 @@
 # Formats
-The Wavefrom OBJ format is currently supported. FBX format support is under construction. 
+The Wavefrom OBJ format is currently supported. MTL is used for defining the materials. Textures can be either jpg or png.
+
 
 ## OBJ format
 Some rules exist
@@ -27,8 +28,11 @@ map_Kd material2.jpg
 ```
 
 
-### .jpg
+### Textures
 
+Textures can be either jpg or png. An obj can have many textures. Do not use jpgs and pngs simultaneously in an mtl file.
+
+#### jpg
 - myModelTexture_xdpi.jpg
   - All textures should be saved in jpg format
   - The jpg should be rectangular up to 8192px
@@ -37,6 +41,9 @@ map_Kd material2.jpg
     - n: 2048px, 95% jpg compression
     - l: 256px, 90% jpg compression
 
+#### png
+- PNG format allows to make foliage (trees, plants) effciently with planes textured with a png image with transparency.
+- Put the keyword "Transparent" in the obj, mtl, mtl material names, and png files. It is used as a keyword in order to enable the transparent rendering.
 
 # Formats Advanced
 
