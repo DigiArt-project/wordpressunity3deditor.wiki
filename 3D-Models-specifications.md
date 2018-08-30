@@ -42,7 +42,7 @@ Textures can be either jpg or png. An obj can have many textures. Do not use jpg
     - l: 256px, 90% jpg compression
 
 #### png
-- PNG format allows to make foliage (trees, plants) effciently with planes textured with a png image with transparency.
+- PNG format allows to make foliage (trees, plants) efficiently with planes textured with a png image with transparency.
 - Put the keyword "Transparent" in the obj, mtl, mtl material names, and png files. It is used as a keyword in order to enable the transparent rendering.
 
 # Formats Advanced
