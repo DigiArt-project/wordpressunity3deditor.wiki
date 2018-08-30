@@ -8,8 +8,8 @@ Some rules exist
 ### .obj 
 
 - myModel.obj
-  - 'g' tag inside .obj file : All meshes should be 'groups' as the 'g' tag denotes. The 'o' (object) tag should not be used at all!
-  - 's off' : the 's' (smoothing meshes) tag should be always off (not 's 1'). We do not want our models to loose their fidelity.
+  - Each obj file should not be more than 256MB!
+  - Smoothing:  : the 's' (smoothing meshes) tag should be always off like this 's off' (opposite 's 1'). We do not want our models to loose their fidelity.
 
 ### .mtl  
 
@@ -53,10 +53,6 @@ This is addressed to the programmers of the plugin. If you are just a simple use
 
 - myModel_Colliders.obj, myModel_CollidersNoOptimization.obj
   - if the 'Colliders' word is within the file name of the obj then the model is automatically imported with colliders. This is useful for objs that serve as terrains
-  - if the 'NoOptimization' word is located in the file name then the obj will not be optimized by Unity3D. This is 
-
-
-
-
+  - if the 'NoOptimization' word is located in the file name then the obj will not be optimized by Unity3D.
 
 
