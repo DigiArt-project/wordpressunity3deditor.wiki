@@ -2,31 +2,34 @@
 The Wavefrom OBJ format is currently supported. MTL is used for defining the materials. Textures can be either jpg or png.
 
 
-## OBJ format
+# OBJ format
 Some rules exist
 
-### .obj 
+## .obj 
 
 - myModel.obj
   - Each obj file should not be more than 256MB!
-  - Smoothing:  : the 's' (smoothing meshes) tag should be always off like this 's off' (opposite 's 1'). We do not want our models to loose their fidelity.
+  - Smoothing causes models to loose their fidelity. It is triggered by 's 1' (opposite 's off') inside the obj file. It is up to you if you want it or not. 
 
-### .mtl  
+## .mtl  
 
 - myModelMaterial.mtl
   - The textures jpgs should be stored without path, e.g. 'map_Kd mymodeltexture.jpg'
-  - 'newmtl building2_NoGlossy': The material names could include the special word 'NoGlossy' that removes any glossiness in Unity3D.
+  - 'newmtl building2_NoGlossy': The material names could include the special word 'NoGlossy' that removes any glossiness in Unity3D. It is up to you if you want glossy meshes.
 
-### Textures
+## Textures
 
-Textures can be either jpg or png. Do not use jpgs and pngs simultaneously in one mtl file. Textures should be rectangular up to 8192px x 8192px  .
+- Textures can be either jpg or png. 
+- Do not use jpgs and pngs simultaneously in one mtl file. 
+- Textures should be rectangular up to 8192px x 8192px  
 
 #### jpg
-- myModelTexture_xdpi.jpg
-  - '_xdpi' is a magic word where x takes the values 'h' (high quality), 'n' (normal quality), 'l' (low) quality that automatically imports the texture jpg with the following parameters:
-    - h: 8192px, 100% jpg compression
-    - n: 2048px, 95% jpg compression
-    - l: 256px, 90% jpg compression
+- 'myModelTexture_xdpi.jpg'
+
+  '_xdpi' is a affects the fidelity of the textures in the game. Use
+    - hdpi: 8192px, 100% jpg compression
+    - ndpi: 2048px, 95% jpg compression
+    - ldpi: 256px, 90% jpg compression
 
 #### png
 - PNG format allows to make foliage (trees, plants) efficiently with planes textured with a png image with transparency.
