@@ -17,25 +17,12 @@ Some rules exist
   - The textures jpgs should be stored without path, e.g. 'map_Kd mymodeltexture.jpg'
   - 'newmtl building2_NoGlossy': The material names could include the special word 'NoGlossy' that removes any glossiness in Unity3D.
 
-  - Multiple texture images. Multiple textures are supported such as 
-
-```
-newmtl interior
-map_Kd material1.jpg
-
-newmtl exterior
-map_Kd material2.jpg
-```
-
-
 ### Textures
 
-Textures can be either jpg or png. An obj can have many textures. Do not use jpgs and pngs simultaneously in an mtl file.
+Textures can be either jpg or png. Do not use jpgs and pngs simultaneously in one mtl file. Textures should be rectangular up to 8192px x 8192px  .
 
 #### jpg
 - myModelTexture_xdpi.jpg
-  - All textures should be saved in jpg format
-  - The jpg should be rectangular up to 8192px
   - '_xdpi' is a magic word where x takes the values 'h' (high quality), 'n' (normal quality), 'l' (low) quality that automatically imports the texture jpg with the following parameters:
     - h: 8192px, 100% jpg compression
     - n: 2048px, 95% jpg compression
